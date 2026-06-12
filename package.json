@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@types/ws": "^8.18.1",
-    "esbuild": "^0.27.3",
+    "esbuild": "^0.28.1",
     "tsx": "^4.21.0"
   },
   "pnpm": {
